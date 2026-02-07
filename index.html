@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Grammar</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Grammarly - Sentence Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Mini-Grammarly / Sentence Helper</h1>
+    
+    <!-- Text Input -->
+    <textarea id="inputText" placeholder="Type or paste your text here..."></textarea>
+    
+    <!-- Buttons -->
+    <div class="buttons">
+      <button onclick="toUpperCase()">UPPERCASE</button>
+      <button onclick="toLowerCase()">lowercase</button>
+      <button onclick="removeExtraSpaces()">Remove Extra Spaces</button>
+      <button onclick="clearText()">Clear</button>
+    </div>
+
+    <!-- Word & Character Count -->
+    <div class="stats">
+      <p>Words: <span id="wordCount">0</span> | Characters: <span id="charCount">0</span></p>
+    </div>
+
+    <!-- Output -->
+    <textarea id="outputText" placeholder="Your corrected text will appear here..." readonly></textarea>
+    <button onclick="copyText()">Copy Text</button>
+  </div>
+
+  <script src="script.js"></script>
+  <button onclick="checkSpelling()">Check Spelling</button>
+  
+
+</body>
+</html>
+
+</body>
+</html>
